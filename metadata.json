@@ -1,0 +1,5 @@
+{
+  "name": "Análise de Perfil do Instagram",
+  "description": "Um aplicativo para coletar informações detalhadas sobre perfis do Instagram para análise estratégica. O formulário se adapta com base no tipo de negócio selecionado pelo cliente.",
+  "requestFramePermissions": []
+}
